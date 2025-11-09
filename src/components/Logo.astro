@@ -1,0 +1,12 @@
+---
+interface Props {
+  size?: string;
+}
+
+const { size = 'text-2xl' } = Astro.props;
+---
+
+<a href="/#hero" class={`${size} font-logo font-semibold text-nowrap tracking-tight text-neutral-900 dark:text-neutral-100`}>
+	Everson
+    <span class="font-extralight text-blue-500 dark:text-blue-400">tech</span>
+</a>

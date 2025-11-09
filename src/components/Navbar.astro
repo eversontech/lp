@@ -1,0 +1,47 @@
+---
+import Logo from "./Logo.astro";
+
+const links = [
+    { href: '/#services', label: 'Services' },
+    { href: '/#cases', label: 'Cases' },
+    { href: '/#about', label: 'About' },
+    { href: '/#articles', label: 'Articles' },
+];
+---
+
+<nav id="main-nav" class="fixed top-0 left-0 right-0 z-50 bg-white dark:bg-neutral-900 border-b border-neutral-500/20 transition-all duration-300 ease-in-out">
+    <div class="flex items-center justify-between container mx-auto py-2 px-4 lg:px-0">
+        <Logo />
+        <div class="flex items-center gap-4">
+            <ul class="hidden lg:flex items-center gap-4 md:flex text-sm uppercase text-neutral-900 dark:text-white">
+                {links.map(link => (
+                    <li>
+                        <a
+                            href={link.href}
+                            class="hover:text-blue-500 transition-colors"
+                        >
+                            {link.label}
+                        </a>
+                    </li>
+                ))}
+            </ul>
+            <button>
+                <a href="/#contact" class="text-sm bg-blue-500 p-2 rounded-md !text-white hover:bg-blue-600 text-nowrap uppercase">
+                    Get in touch
+                </a>
+            </button>
+            <button 
+                onclick="toggleDarkMode()" 
+                class="p-2 rounded-lg hover:bg-neutral-100 text-neutral-900 dark:hover:bg-neutral-800 dark:text-neutral-50 transition-colors cursor-pointer"
+                aria-label="Toggle dark mode"
+            >
+                <svg class="w-6 h-6 dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                </svg>
+                <svg class="w-6 h-6 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+            </button>
+        </div>
+    </div>
+</nav>

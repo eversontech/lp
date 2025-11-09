@@ -1,0 +1,315 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+import Logo from '../components/Logo.astro';
+
+const services = [
+    {
+        kicker: "Software Development",
+        title: "Boost your digital presence with a website and engaging features",
+        paragraphs: [
+            "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse sunt error tenetur odit cupiditate itaque vel aperiam? Voluptates, reprehenderit veritatis? Minus consectetur odio distinctio nostrum incidunt deleniti commodi quam facere.",
+        ],
+        bullets: [
+            "E-commerce platforms",
+            "Web applications",
+            "Landing pages",
+            "Blogs and content hubs",
+            "RESTful API services",
+        ],
+        image: "/service3.png",
+    },
+    {
+        kicker: "Artificial Intelligence",
+        title: "Transform your business with AI-powered solutions",
+        paragraphs: [
+            "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse sunt error tenetur odit cupiditate itaque vel aperiam? Voluptates, reprehenderit veritatis? Minus consectetur odio distinctio nostrum incidunt deleniti commodi quam facere.",
+            "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse sunt error tenetur odit cupiditate itaque vel aperiam? Voluptates, reprehenderit veritatis? Minus consectetur odio distinctio nostrum incidunt deleniti commodi quam facere.",
+        ],
+        image: "/service2.png",
+    },
+    {
+        kicker: "Data Management",
+        title: "Ensure that your data is secure, reliable, and accessible",
+        paragraphs: [
+            "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse sunt error tenetur odit cupiditate itaque vel aperiam? Voluptates, reprehenderit veritatis? Minus consectetur odio distinctio nostrum incidunt deleniti commodi quam facere.",
+        ],
+        bullets: [
+            "Deployment of SQL and NoSQL databases",
+            "Design and implementation of data pipelines",
+            "Development of ETL/ELT processes",
+            "Cloud-based data solutions on AWS & Azure",
+        ],
+        image: "/service1.png",
+    },
+];
+
+const articleCards = [
+    {
+        title: 'Building Scalable Web Applications',
+        description: 'Learn the best practices for building web applications that can handle growth and scale effectively.',
+        href: '/articles/scalable-web-applications'
+    },
+    {
+        title: 'AI in Modern Software Development',
+        description: 'Explore how artificial intelligence is transforming the software development landscape.',
+        href: '/articles/ai-software-development'
+    },
+    {
+        title: 'Effective Team Collaboration',
+        description: 'Discover strategies to enhance collaboration within your development team for better productivity.',
+        href: '/articles/effective-team-collaboration'
+    }
+]
+
+const caseStudies = [
+    {
+        id: "hypera",
+        name: "Hypera",
+        url: "https://www.hypera.com.br",
+        displayUrl: "hypera.com.br",
+        description:
+            "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam error magnam consequuntur culpa, aliquid minima nisi quibusdam officiis beatae vitae eius natus libero eligendi quaerat voluptatum, facilis sit ea a!",
+        image: "/clients/portfolio-hypera.png",
+    },
+    {
+        id: "cocari",
+        name: "Cocari",
+        url: "https://www.cocari.com.br",
+        displayUrl: "cocari.com.br",
+        description:
+            "Placeholder copy to be replaced with project highlights for Cocari. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        image: "/clients/portfolio-hypera.png",
+    },
+    {
+        id: "smartfit",
+        name: "Smartfit",
+        url: "https://www.smartfit.com.br",
+        displayUrl: "smartfit.com.br",
+        description:
+            "Placeholder copy to be replaced with project highlights for Smartfit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        image: "/clients/portfolio-hypera.png",
+    },
+    {
+        id: "aurea",
+        name: "Áurea",
+        url: "https://www.aurea.com",
+        displayUrl: "aurea.com",
+        description:
+            "Placeholder copy to be replaced with project highlights for Áurea. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        image: "/clients/portfolio-hypera.png",
+    },
+    {
+        id: "mantecorp",
+        name: "Mantecorp Skincare",
+        url: "https://www.mantecorp.com.br",
+        displayUrl: "mantecorp.com.br",
+        description:
+            "Placeholder copy to be replaced with project highlights for Mantecorp Skincare. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        image: "/clients/portfolio-hypera.png",
+    },
+    {
+        id: "hypera-pharma",
+        name: "Hypera Pharma",
+        url: "https://www.hyperapharma.com.br",
+        displayUrl: "hyperapharma.com.br",
+        description:
+            "Placeholder copy to be replaced with broader Hypera Pharma partnership outcomes. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        image: "/clients/portfolio-hypera.png",
+    },
+];
+---
+<Layout>
+    <header id="hero" class="bg-[#DDEFFF] pt-12">
+        <div class="flex flex-col items-center justify-center gap-4 pt-16">
+            <Logo size="text-5xl !text-neutral-900"/>
+            <ul class="flex items-center gap-2 uppercase text-xs md:text-sm text-neutral-900">
+                <li>Software Development</li>
+                <li>Artificial intelligence</li>
+                <li>Consulting</li>
+            </ul>
+            <button>
+                <a href="/#services"
+                   class="bg-white px-4 py-2 rounded-md text-blue-500 hover:text-white hover:bg-blue-500 text-nowrap transition-colors">
+                    Empowering bussinesses through technology
+                </a>
+            </button>
+            <div class="h-[30vh] lg:h-[50vh] w-full bg-cover md:bg-contain bg-bottom bg-no-repeat"
+                 style="background-image: url('/header.png');"></div>
+        </div>
+        <div class="bg-blue-500">
+            <div class="flex items-space-between justify-center text-white container mx-auto gap-2 h-16 py-4 overflow-x-auto">
+                <img src="/clients/hypera.svg" alt="Hypera"/>
+                <img src="/clients/smartfit.svg" alt="Smartfit"/>
+                <img src="/clients/neoquimica.svg" alt="Nequimica"/>
+                <img src="/clients/cocari.svg" alt="Cocari"/>
+                <img src="/clients/vg.svg" alt="VG"/>
+                <img src="/clients/revest.svg" alt="Revest"/>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="pt-24 px-4 lg:px-0">
+        <h2 class="text-center mb-4">Services</h2>
+        <div class="container mx-auto">
+            {services.map((service, index) => (
+                    <article
+                            class={`flex flex-col lg:flex-row overflow-hidden items-center gap-8 mb-16 ${
+                                index % 2 === 1 ? 'lg:flex-row-reverse' : ''
+                            }`}
+                    >
+                        <img
+                                src={service.image}
+                                alt={service.kicker}
+                                class="h-64 w-full object-cover lg:h-full lg:w-1/2"
+                                loading="lazy"
+                        />
+                        <div class="flex flex-1 flex-col gap-4 text-left">
+                            <span class="text-sm font-semibold uppercase tracking-[0.3em] text-blue-500 dark:text-blue-300">{service.kicker}</span>
+                            <h3>{service.title}</h3>
+                            {service.paragraphs.map((paragraph) => (
+                                    <p class="text-base text-neutral-600 dark:text-neutral-400">{paragraph}</p>
+                            ))}
+                        </div>
+                    </article>
+            ))}
+        </div>
+    </section>
+
+    <section id="cases" class="px-4 lg:px-0">
+        <div class="container mx-auto p-8 lg:p-24 bg-neutral-100 dark:bg-neutral-900/50 rounded-2xl">
+            <h2 class="text-center mb-4">Cases</h2>
+            <div class="grid grid-cols-1 gap-12 lg:gap-16">
+                {caseStudies.map((defaultCase) => (
+                        <article class="grid grid-cols-1 lg:grid-cols-2 items-center gap-4">
+                            <img
+                                    src={defaultCase.image}
+                                    alt={defaultCase.name}
+                                    class="w-full rounded-2xl"
+                                    loading="lazy"
+                                    data-case-image
+                            />
+                            <div>
+                                <h3 class="text-2xl font-semibold text-neutral-900 dark:text-neutral-100"
+                                    data-case-name>{defaultCase.name}</h3>
+                                <a
+                                        href={defaultCase.url}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        class="inline-flex items-center gap-2 text-blue-500 transition-colors hover:text-blue-600 dark:text-blue-300 dark:hover:text-blue-200"
+                                        data-case-link
+                                >
+                                    <span data-case-display>{defaultCase.displayUrl}</span>
+                                    <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.5"
+                                         viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                              d="m9.75 14.25 6-6m0 0h-4.5m4.5 0v4.5"/>
+                                    </svg>
+                                </a>
+                                <p class="text-sm text-neutral-600 dark:text-neutral-400"
+                                   data-case-description>{defaultCase.description}</p>
+                            </div>
+                        </article>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="pt-24">
+        <div class="container mx-auto px-4 lg:px-0">
+            <h2 class="text-center mb-4">About me</h2>
+            <div class="flex flex-col lg:flex-row items-center gap-4 lg:px-32">
+                <img
+                        src="/aboutme.png"
+                        alt="About me"
+                        class=""
+                        loading="lazy"
+                />
+                <article class="flex flex-col items-start gap-4">
+                    <h3 class="!text-3xl bg-black text-white px-4 py-2 lg:-ms-12">I'm Everson</h3>
+                    <p>
+                        I'm a software engineer with a passion for building web applications and artificial intelligence
+                        solutions.
+                        I'm a quick learner and I'm always looking for new challenges.
+                    </p>
+
+                    <p>
+                        Specialized in Front-End dictum tincidunt fringilla commodo lacinia malesuada cras lobortis.
+                        Aliquet
+                        ut
+                        sapien tellus neque pretium pellentesque morbi.
+                    </p>
+
+                    <p>
+                        Specialized in Front-End dictum tincidunt fringilla commodo lacinia malesuada cras lobortis.
+                        Aliquet
+                        ut
+                        sapien tellus neque pretium pellentesque morbi.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="articles" class="py-24">
+        <h2 class="text-center">Articles</h2>
+        <div class="container mx-auto px-4 lg:px-0">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+                {articleCards.map((card) => (
+                        <article class="bg-neutral-100 dark:bg-neutral-900/50 p-6 rounded-lg flex flex-col gap-4 w-full">
+                            <h3 class="text-2xl mb-2">{card.title}</h3>
+                            <p>{card.description}</p>
+                            <a href={card.href}
+                               class="inline-flex items-center gap-2 text-sm font-semibold text-blue-500 hover:text-blue-600 dark:text-blue-300 dark:hover:text-blue-200">
+                                Read more
+                                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.5"
+                                     viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                          d="m7.5 16.5 9-9m0 0h-6.75m6.75 0V13.5"/>
+                                </svg>
+                            </a>
+                        </article>
+                ))}
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-neutral-100 dark:bg-neutral-800/50">
+        <div class="container mx-auto px-4 lg:px-0">
+            <div class="text-center mb-4">
+                <h2>Get in touch</h2>
+                <p>
+                    Fill out the form or feel free to send a message on <a
+                        href="https://www.linkedin.com/in/eversontech" target="_blank"
+                        class="text-blue-500 hover:text-blue-600 transition-colors">Linkedin</a>
+                </p>
+            </div>
+            <form class="flex flex-col items-center justify-center gap-4">
+                <div class="w-full flex flex-col items-start justify-center gap-2">
+                    <label for="name" class="font-bold">Name</label>
+                    <input type="text" placeholder="Your name" id="name" name="name"
+                           class="w-full p-2 rounded-md bg-white dark:text-white dark:bg-neutral-900 border border-neutral-500/20 dark:border-neutral-800/20"/>
+                </div>
+                <div class="w-full flex flex-col items-start justify-center gap-2">
+                    <label for="email" class="font-bold">Email</label>
+                    <input type="email" placeholder="Your email" id="email" name="email"
+                           class="w-full p-2 rounded-md bg-white dark:text-white dark:bg-neutral-900 border border-neutral-500/20 dark:border-neutral-800/20"/>
+                </div>
+                <div class="w-full flex flex-col items-start justify-center gap-2">
+                    <label for="subject" class="font-bold">Subject</label>
+                    <input type="text" placeholder="Your subject" id="subject" name="subject"
+                           class="w-full p-2 rounded-md bg-white dark:text-white dark:bg-neutral-900 border border-neutral-500/20 dark:border-neutral-800/20"/>
+                </div>
+                <div class="w-full flex flex-col items-start justify-center gap-2">
+                    <label for="message" class="font-bold">Message</label>
+                    <textarea placeholder="Your message" rows="6" id="message" name="message"
+                              class="w-full p-2 rounded-md bg-white dark:text-white dark:bg-neutral-900 border border-neutral-500/20 dark:border-neutral-800/20"></textarea>
+                </div>
+                <button type="submit"
+                        class="bg-blue-500 w-full text-white py-2 px-4 rounded-md hover:bg-blue-600 transition-colors">
+                    Send your message
+                </button>
+            </form>
+        </div>
+    </section>
+</Layout>
